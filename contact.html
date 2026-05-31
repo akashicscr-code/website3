@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系咨询 - 日本接送服务</title>
+    <link rel="stylesheet" href="styles/tailwind.css">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body class="bg-gray-100">
+    <header class="bg-white shadow">
+        <div class="container mx-auto p-4">
+            <h1 class="text-2xl font-bold">联系我们</h1>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4">
+        <section class="bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-xl font-semibold mb-4">咨询表单</h2>
+            <form action="#" method="post" class="space-y-4">
+                <div>
+                    <label for="name" class="block text-sm font-medium text-gray-700">姓名</label>
+                    <input type="text" id="name" name="name" required class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                </div>
+                <div>
+                    <label for="email" class="block text-sm font-medium text-gray-700">电子邮件</label>
+                    <input type="email" id="email" name="email" required class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:border-indigo-500 focus:ring-indigo-500">
+                </div>
+                <div>
+                    <label for="message" class="block text-sm font-medium text-gray-700">留言</label>
+                    <textarea id="message" name="message" rows="4" required class="mt-1 block w-full border-gray-300 rounded-md shadow-sm focus:border-indigo-500 focus:ring-indigo-500"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-indigo-600 text-white py-2 rounded-md hover:bg-indigo-700">发送咨询</button>
+            </form>
+        </section>
+
+        <section class="mt-8 bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-xl font-semibold mb-4">咨询渠道</h2>
+            <p>您可以通过以下方式与我们联系：</p>
+            <ul class="list-disc list-inside">
+                <li>电话: +81 123 456 789</li>
+                <li>电子邮件: info@japanshuttle.com</li>
+                <li>WhatsApp: <a href="https://wa.me/123456789" class="text-indigo-600">点击这里咨询</a></li>
+            </ul>
+        </section>
+
+        <section class="mt-8 bg-white p-6 rounded-lg shadow-md">
+            <h2 class="text-xl font-semibold mb-4">服务时间</h2>
+            <p>我们的服务时间为24小时，随时欢迎您的咨询！</p>
+        </section>
+    </main>
+
+    <footer class="bg-white shadow mt-8">
+        <div class="container mx-auto p-4 text-center">
+            <p class="text-gray-600">© 2023 日本接送服务. 保留所有权利.</p>
+        </div>
+    </footer>
+
+    <script src="scripts/app.js"></script>
+    <script src="scripts/i18n.js"></script>
+</body>
+</html>
